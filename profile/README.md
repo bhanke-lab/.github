@@ -4,16 +4,16 @@
 
 <!-- BOARD:START -->
 
-![Andon board: 6 in service, 1 pm due](https://raw.githubusercontent.com/bhanke-lab/.github/main/profile/board.svg?v=202612031215)
+![Andon board: 6 in service, 1 pm due](https://raw.githubusercontent.com/bhanke-lab/.github/main/profile/board.svg?v=202612041840)
 
 <details>
 <summary>shift log</summary>
 
 ```diff
 @@ -0,0 +1,12 @@ shift log
++ 2026-12-03  6a9822b  TENON: [private]
++ 2026-12-03  ed739e9  TENON: [private]
 + 2026-12-02  fb5055d  TENON: [private]
-+ 2026-12-02  8b68ffb  TENON: [private]
-+ 2026-12-01  73b64e6  TENON: [private]
   2026-10-01  1708567  trimtab: [private]
   2026-10-01  e383626  trimtab: [private]
   2026-09-30  2f9df00  trimtab: [private]
