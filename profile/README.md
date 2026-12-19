@@ -4,19 +4,19 @@
 
 <!-- BOARD:START -->
 
-![Andon board: 6 in service, 1 pm due](https://raw.githubusercontent.com/bhanke-lab/.github/main/profile/board.svg?v=202612181602)
+![Andon board: 6 in service, 1 pm due](https://raw.githubusercontent.com/bhanke-lab/.github/main/profile/board.svg?v=202612191520)
 
 <details>
 <summary>shift log</summary>
 
 ```diff
 @@ -0,0 +1,12 @@ shift log
++ 2026-12-18  ebf8272  trimtab: [private]
   2026-12-10  23290f3  TENON: [private]
   2026-12-09  60d24f4  TENON: [private]
   2026-12-06  8731176  TENON: [private]
   2026-10-01  1708567  trimtab: [private]
   2026-10-01  e383626  trimtab: [private]
-  2026-09-30  2f9df00  trimtab: [private]
   2026-08-05  daf982c  garmin-notion: fix: replace disabled keepalive action with d...
   2026-07-31  d9b92a3  notion-morning-print: feat: add env.example file and encourage data...
   2026-07-31  d6a3bdd  notion-morning-print: refactor: update README for clarity on task p...
